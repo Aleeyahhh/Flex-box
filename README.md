@@ -1,2 +1,1 @@
-# flex-box
-A practice on flexbox
+# Flex-Box practice
