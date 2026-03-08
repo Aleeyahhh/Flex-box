@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox</title>
+   <style>
+    .container{
+        display: flex;
+        gap: 2rem;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        flex: 1;
+    }
+
+    .testimonial{
+        background-color: sienna;
+        padding: 10px;
+        margin: 0 10px;
+        border-radius: 10px;
+        flex: 1;
+    }
+
+    .header{
+       text-align: center;
+       font-size: 24px;
+    }
+
+   
+    img{
+        border-radius: 50%;
+        height: 100px;
+        width: 100px;
+    }
+
+    .p{
+        text-align: center;
+    }
+
+    @media (max-width:684px){
+        .container{
+            flex-direction: column;
+
+        }
+    }
+   </style>
+</head>
+<body>
+    <!--div for the flexbox container-->
+    <div class="container">
+        <!--div for the first testimonial-->
+        <div class="testimonial">
+             <img src="../images/coffee.jpg" alt="">
+             <h3 class="header">Stella</h3>
+             <p class="p">Lorem ipsum dolor sit, amet consectetur
+                Quaerat ab quidem nemo dignissimos  
+                similique adipisci a rerum nesciunt</p>
+        </div>
+        
+        <!--div for second testimonial-->
+        <div class="testimonial">
+             <img src="../images/breads.jpg" alt="">
+             <h3 class="header">Brenda</h3>
+             <p class="p">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quis, alias dignissimos, sed nobis animi culpa voluptatibus quo repellat</p>
+        </div>
+
+        <!--div for third testimonial-->
+        <div class="testimonial">
+             <img src="../images/cakes.jpg" alt="">
+             <h3 class="header">Fateemah</h3>
+             <p class="p">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Soluta culpa officia nulla quia ipsa quo aspernatur ex fuga fugiat </p>
+        </div>
+    </div>
+</body>
+</html>
